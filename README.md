@@ -7,6 +7,7 @@ MockMate is an intelligent interview simulator designed to bridge the gap betwee
 ## 🚀 Tech Stack
 - **Framework:** Next.js (App Router)
 - **AI Engine:** Google Gemini 2.5 Flash
+- **Deployment:** Vercel
 - **Database:** MongoDB Atlas
 - **Styling:** Tailwind CSS
 - **Authentication:** NextAuth / JWT
